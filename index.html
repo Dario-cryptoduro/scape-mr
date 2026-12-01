@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SCAPE MR | Escape Room para Hackers</title>
+  <meta name="description" content="Scape MR - Escape room para hackers. Usa ordenadores de distintas calidades para desbloquear la salida.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="scanlines"></div>
+  <div class="matrix-bg" id="matrix"></div>
+
+  <header class="header">
+    <div class="logo">
+      <span class="glitch" data-text="SCAPE MR">SCAPE MR</span>
+    </div>
+    <nav class="nav">
+      <a href="#experiencia">Experiencia</a>
+      <a href="#estaciones">Estaciones</a>
+      <a href="#reto">El Reto</a>
+      <a href="#reservar">Reservar</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menú">☰</button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-content">
+        <p class="terminal-line">> SISTEMA INICIADO...</p>
+        <h1 class="hero-title">
+          <span class="line">ACCESO DENEGADO</span>
+          <span class="line accent">DESBLOQUEA LA SALIDA</span>
+        </h1>
+        <p class="hero-subtitle">
+          Escape room para hackers. Ordenadores de distintas calidades.<br>
+          Solo los mejores saldrán.
+        </p>
+        <div class="hero-actions">
+          <a href="#reservar" class="btn primary">INICIAR MISIÓN</a>
+          <a href="#experiencia" class="btn secondary">VER DETALLES</a>
+        </div>
+        <div class="status-bar">
+          <span class="status online">● SISTEMA ONLINE</span>
+          <span class="status">DIFICULTAD: ALTA</span>
+          <span class="status">JUGADORES: 2-6</span>
+        </div>
+      </div>
+      <div class="hero-terminal">
+        <div class="terminal-window">
+          <div class="terminal-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="terminal-title">root@scape-mr:~#</span>
+          </div>
+          <div class="terminal-body" id="terminal">
+            <p>> Conectando a la red local...</p>
+            <p>> Escaneando puertos...</p>
+            <p class="success">[OK] 3 estaciones detectadas</p>
+            <p>> Cargando protocolos de seguridad...</p>
+            <p class="warning">[WARN] Nivel de encriptación: MÁXIMO</p>
+            <p>> Esperando input del usuario<span class="cursor">_</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCIA -->
+    <section id="experiencia" class="section">
+      <div class="section-header">
+        <span class="section-tag">01 // EXPERIENCIA</span>
+        <h2>No es un escape room normal</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-icon">💻</div>
+          <h3>Hardware real</h3>
+          <p>Usa ordenadores de distintas generaciones y potencias. Desde máquinas lentas hasta workstations potentes. Cada una tiene su propio desafío.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🔓</div>
+          <h3>Desbloquea la salida</h3>
+          <p>La puerta no se abre con llaves. Solo se abre cuando consigues comprometer el sistema central usando las herramientas de cada estación.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🧠</div>
+          <h3>Pensamiento hacker</h3>
+          <p>Necesitarás lógica, observación, trabajo en equipo y un poco de conocimiento técnico. No hace falta ser experto, pero sí pensar como uno.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESTACIONES -->
+    <section id="estaciones" class="section dark">
+      <div class="section-header">
+        <span class="section-tag">02 // ESTACIONES</span>
+        <h2>Ordenadores de distintas calidades</h2>
+        <p class="section-desc">Cada estación tiene limitaciones reales. Aprende a trabajar con lo que tienes.</p>
+      </div>
+      <div class="stations">
+        <div class="station low">
+          <div class="station-badge">LOW-END</div>
+          <h3>Terminal Legacy</h3>
+          <ul>
+            <li>Procesador lento</li>
+            <li>Poca memoria RAM</li>
+            <li>Interfaz limitada</li>
+            <li>Herramientas básicas</li>
+          </ul>
+          <p class="station-note">Ideal para tareas simples y reconocimiento inicial.</p>
+        </div>
+        <div class="station mid">
+          <div class="station-badge">MID-RANGE</div>
+          <h3>Workstation Estándar</h3>
+          <ul>
+            <li>Rendimiento equilibrado</li>
+            <li>Más herramientas disponibles</li>
+            <li>Acceso a redes internas</li>
+            <li>Capacidad de análisis</li>
+          </ul>
+          <p class="station-note">El punto intermedio. Versátil y fiable.</p>
+        </div>
+        <div class="station high">
+          <div class="station-badge">HIGH-END</div>
+          <h3>Mainframe Elite</h3>
+          <ul>
+            <li>Máxima potencia</li>
+            <li>Herramientas avanzadas</li>
+            <li>Acceso privilegiado</li>
+            <li>Capacidad de explotación</li>
+          </ul>
+          <p class="station-note">La máquina más potente. Úsala con inteligencia.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EL RETO -->
+    <section id="reto" class="section">
+      <div class="section-header">
+        <span class="section-tag">03 // EL RETO</span>
+        <h2>Objetivo: Desbloquear la salida</h2>
+      </div>
+      <div class="reto-content">
+        <div class="reto-text">
+          <p>Estáis atrapados en un entorno controlado. El sistema de seguridad ha sellado la salida. La única forma de escapar es comprometer el núcleo del sistema usando las estaciones disponibles.</p>
+          <p>Cada ordenador tiene privilegios y limitaciones diferentes. Tendréis que mover información, ejecutar comandos, descifrar pistas y coordinaros entre estaciones.</p>
+          <p class="highlight">El tiempo corre. El sistema se adapta. Solo un equipo coordinado logrará la salida.</p>
+        </div>
+        <div class="reto-stats">
+          <div class="stat">
+            <span class="stat-value">60</span>
+            <span class="stat-label">minutos</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">2-6</span>
+            <span class="stat-label">jugadores</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">★★★★☆</span>
+            <span class="stat-label">dificultad</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESERVAR -->
+    <section id="reservar" class="section cta-section">
+      <div class="cta-box">
+        <h2>¿Listo para el desafío?</h2>
+        <p>Reserva tu sesión y demuestra que puedes desbloquear la salida.</p>
+        <form class="contact-form" id="reservaForm">
+          <div class="form-row">
+            <input type="text" name="nombre" placeholder="Nombre del equipo" required>
+            <input type="email" name="email" placeholder="Email de contacto" required>
+          </div>
+          <div class="form-row">
+            <input type="number" name="jugadores" placeholder="Nº jugadores (2-6)" min="2" max="6" required>
+            <input type="date" name="fecha" required>
+          </div>
+          <textarea name="mensaje" placeholder="Mensaje opcional..." rows="3"></textarea>
+          <button type="submit" class="btn primary full">ENVIAR SOLICITUD</button>
+        </form>
+        <p class="form-note">* Formulario de demostración. Conecta tu backend o servicio de reservas para producción.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">SCAPE MR</div>
+      <p>Escape Room para Hackers · Desbloquea la salida</p>
+      <p class="copyright">© 2026 Scape MR. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
